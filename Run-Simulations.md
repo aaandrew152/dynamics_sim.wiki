@@ -2,7 +2,7 @@ See below for an example Run Simulations page, parts which you can customize are
 
     from wrapper import GameDynamicsWrapper, VariedGame
 
-    from dynamics.wright_fisher import WrightFisher
+    **from dynamics.wright_fisher import WrightFisher**_WrightFisher, Moran, Replicator_
 
     from games.humbly_signaling import Costly_Signaling
 
