@@ -28,7 +28,7 @@ The game you would like to test:
 
     from games.humbly_signaling import Costly_Signaling
 
-Any tests (multiple are possible) you would like to run (see tests for more details on customization of a test):
+Any [[tests|Tests]] you would like to run:
 
     def test_single_simulation(self):#Runs the program and outputs time plot
         s = GameDynamicsWrapper(Costly_Signaling, WrightFisher)
