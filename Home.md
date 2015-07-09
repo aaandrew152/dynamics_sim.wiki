@@ -1,4 +1,4 @@
-The RunSimulations module is the heart of the program. From here choose which simulations you would like to run on which games.
+The [[RunSimulations|Run Simulations]] module is the heart of the program. From here choose which simulations you would like to run on which games.
 
 You will see several of the possible tests when you first open the module, comment out any you do not wish to run and start the program to see it in action.
 
