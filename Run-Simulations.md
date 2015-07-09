@@ -23,3 +23,13 @@ See below for an example Run Simulations page
 First determine which dynamic processes are necessary and import them in place of:
 
     from dynamics.wright_fisher import WrightFisher 
+
+The game you would like to test:
+
+    from games.humbly_signaling import Costly_Signaling
+
+Any tests (multiple are possible) you would like to run (see tests for more details on customization of a test):
+
+    def test_single_simulation(self):#Runs the program and outputs time plot
+        s = GameDynamicsWrapper(Costly_Signaling, WrightFisher)
+        s.simulate(num_gens=50, graph=dict(NAME=True))
