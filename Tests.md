@@ -1,4 +1,4 @@
-Lets break down a test and enumerate the possibilities:
+Lets break down a test and list the possibilities:
 
     def test_single_simulation(self):#Runs the program and outputs time plot
         s = GameDynamicsWrapper(Costly_Signaling, WrightFisher, game_kwargs=dict(a=2)
@@ -18,4 +18,6 @@ Finally choose which simulation(s) the test should run (multiple instances of th
     s.simulate(...)
 
 If using GameDynamicsWrapper either simulate_LINK or simulate_many_LINK can be used 
+
+If using VariedGame vary_param_LINK varies one parameter and vary_2params_LINK varies two parameters
 
