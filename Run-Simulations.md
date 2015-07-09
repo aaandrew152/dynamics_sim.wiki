@@ -20,5 +20,6 @@ See below for an example Run Simulations page
     if __name__ == '__main__':
         unittest.main()
 
-First determine which dynamic processes are necessary and import them in place of 
+First determine which dynamic processes are necessary and import them in place of:
+
     from dynamics.wright_fisher import WrightFisher 
