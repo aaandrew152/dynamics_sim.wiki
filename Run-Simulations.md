@@ -1,8 +1,8 @@
-See below for an example Run Simulations page, parts which you can customize are Bolded, with options in italics
+See below for an example Run Simulations page
 
     from wrapper import GameDynamicsWrapper, VariedGame
 
-    **from dynamics.wright_fisher import WrightFisher**_WrightFisher, Moran, Replicator_
+    from dynamics.wright_fisher import WrightFisher 
 
     from games.humbly_signaling import Costly_Signaling
 
@@ -19,3 +19,6 @@ See below for an example Run Simulations page, parts which you can customize are
 
     if __name__ == '__main__':
         unittest.main()
+
+First determine which dynamic processes are necessary and import them in place of 
+    from dynamics.wright_fisher import WrightFisher 
