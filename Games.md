@@ -3,16 +3,16 @@ Here is an example of the Hawk Dove game:
     from games.game import Game
 
     class HawkDove(Game):
-        DEFAULT_PARAMS = dict(v=30, c=60, player1_prop=0.5)
+        DEFAULT_PARAMS = dict(v=30, c=60)
         STRATEGY_LABELS = ('Hawk', 'Dove')
         PLAYER_LABELS = ('Player 1', 'Player 2')
         EQUILIBRIA_LABELS = ('All_Hawk', 'All_Dove', 'Hawk_Dove', 'Dove_Hawk')
 
-        def __init__(self, v, c, player1_prop, equilibrium_tolerance=0.1):
+        def __init__(self, v, c, equilibrium_tolerance=0.1):
             payoff_matrix = (( (v - c) / 2.0, v),
                              (0, v / 2.0))
 
-            player_dist = (player1_prop, 1 - player1_prop)
+            player_dist = (1/2, 1/2)
             super(HawkDove, self).__init__(payoff_matrices=payoff_matrix, player_frequencies=player_dist,      equilibrium_tolerance=equilibrium_tolerance)
 
         @classmethod
