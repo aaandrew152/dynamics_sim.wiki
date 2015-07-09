@@ -1,4 +1,5 @@
-    
+Here is an example of the Hawk Dove game:   
+
     from games.game import Game
 
     class HawkDove(Game):
@@ -28,4 +29,4 @@
             elif state[0][1] >= threshold:
                return 3
            else:
-                return super(HawkDove, cls).classify(params, state, tolerance)
+               return super(HawkDove, cls).classify(params, state, tolerance)
