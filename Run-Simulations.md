@@ -1,4 +1,4 @@
-See below for an example Run Simulations page
+See below for an example:
 
     from wrapper import GameDynamicsWrapper, VariedGame
 
