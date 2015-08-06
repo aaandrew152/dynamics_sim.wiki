@@ -1,4 +1,4 @@
-Lets break down a test and list the possibilities:
+Lets break down a test and list the possibilities,
 
     def test_single_simulation(self):#Runs the program and outputs time plot
         s = GameDynamicsWrapper(Costly_Signaling, WrightFisher, game_kwargs=dict(a=2)
