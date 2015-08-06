@@ -30,3 +30,10 @@ Here is an example of the Hawk Dove game:
                return 3
            else:
                return super(HawkDove, cls).classify(params, state, tolerance)
+
+Determine which game you wish to model and subclass the game class.  
+First create the defaults for the game.  
+Next determine the payoff matrices for each player they should be n-dimensional matrices which vary player 1's strategy at the first level, then player 2's strategy at the second level etc...  
+Call the super class method with the matrices, player distributions, and equilibria.  
+Override the classification of equilibria method if you wish to classify different equilibria.  
+The first index of the state determines the player, and the second index determine their strategy.
