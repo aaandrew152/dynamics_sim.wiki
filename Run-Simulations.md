@@ -1,4 +1,4 @@
-See below for an example:
+We break down each line below:
 
     from wrapper import GameDynamicsWrapper, VariedGame
 
@@ -24,7 +24,7 @@ First determine which dynamic processes are necessary and import them in place o
 
     from dynamics.wright_fisher import WrightFisher 
 
-The game you would like to test:
+The [[game|Games]] you would like to test:
 
     from games.humbly_signaling import Costly_Signaling
 
