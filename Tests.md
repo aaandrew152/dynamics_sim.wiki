@@ -11,7 +11,7 @@ This name can be any valid python string and will have no effect on the simulati
 * First argument is the game to run 
 * Second argument is the dynamics process (WrightFisher, Moran, and replicator dynamics are available)  
 * 'game_kwargs' is an optional dictionary argument which changes parameters of the game (otherwise their default values chosen in the [[game|games]] will be used)  
-* 'dynamics_kwargs_LINK' is an optional dictionary argument which changes dynamics parameters (see link for options)
+* [['dynamics_kwargs'|dynamics]] is an optional dictionary argument which changes dynamics parameters (see link for options)
 
 Finally choose which simulation(s) the test should run (multiple instances of this line will run multiple simulations).
 
