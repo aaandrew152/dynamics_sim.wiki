@@ -17,7 +17,7 @@ Finally choose which simulation(s) the test should run (multiple instances of th
 
     s.simulate(...)
 
-If using GameDynamicsWrapper either simulate_LINK or simulate_many_LINK can be used 
+If using GameDynamicsWrapper either [[simulate|simulate]] or [[simulate_many|simulate_many]] can be used 
 
 If using VariedGame vary_param_LINK varies one parameter and vary_2params_LINK varies two parameters
 
