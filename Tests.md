@@ -7,10 +7,10 @@ Lets break down a test and list the possibilities,
 First choose a name for the test (test_single_simulation)
 This name can be any valid python string and will have no effect on the simulation  
 
-* Generate the game wrapper s = GameDynamicsWrapper(...), note: VariedGame is an option if you would like to run multiple simulations varying parameters accross them
-* First argument is the game to run (Costly_Signaling)  
-* Second argument is dynamics processes (WrightFisher)  
-* 'game_kwargs' is an optional dictionary argument which changes parameters of the game (otherwise their default values chosen in game_LINK will be used)  
+* Generate the game wrapper s = GameDynamicsWrapper(...) if you wish to keep parameters constant. Otherwise you can use VariedGame if you would like to run multiple simulations varying parameters accross them
+* First argument is the game to run 
+* Second argument is the dynamics process (WrightFisher, Moran, and replicator dynamics are available)  
+* 'game_kwargs' is an optional dictionary argument which changes parameters of the game (otherwise their default values chosen in the [[game|games]] will be used)  
 * 'dynamics_kwargs_LINK' is an optional dictionary argument which changes dynamics parameters (see link for options)
 
 Finally choose which simulation(s) the test should run (multiple instances of this line will run multiple simulations).
@@ -19,5 +19,5 @@ Finally choose which simulation(s) the test should run (multiple instances of th
 
 If using GameDynamicsWrapper either [[simulate|Simulate]] or [[simulate_many|Simulate Many]] can be used 
 
-If using VariedGame vary_param_LINK varies one parameter and vary_2params_LINK varies two parameters
+If using VariedGame [[vary_param|Vary Param]] varies one parameter and [[vary_2params|Vary 2 params]] varies two parameters
 
