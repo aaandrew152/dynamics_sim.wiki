@@ -19,5 +19,5 @@ Finally choose which simulation(s) the test should run (multiple instances of th
 
 If using GameDynamicsWrapper either [[simulate|Simulate]] or [[simulate_many|Simulate Many]] can be used 
 
-If using VariedGame [[vary_param|Vary Param]] varies one parameter and [[vary_2params|Vary 2 params]] varies two parameters
+If using VariedGame [[vary_param|Varied Game]] varies one parameter and [[vary_2params|Varied Game]] varies two parameters
 
