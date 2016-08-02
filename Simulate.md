@@ -6,4 +6,3 @@ Optional parameters:
 * num_gens=DEFAULT_GENERATIONS, the number of generations for the simulation.
 * graph=dict('on'=1), the [[graph|graph]] options to be included, see link for more details.
 * return_labeled=True, whether or not the graph should be labeled.
-* class_end=True, whether you wish to classify only the last generation or instead every generation.
