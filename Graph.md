@@ -10,5 +10,5 @@ would run the simulation with area=True and lineArray=[(1, 2, 0, 5)]
 Key values, with example values:
 * lineArray=[(1, 2, 0, 5), (0, 100, 2, 0)], draws lines using the tuples as end points (xStart, xEnd, yStart, yEnd)
 * normalize=5, if a value is inputted the axis values will be normalized to that value.
-* options=['area'], these are turned on when included inside options
+* options=['area'], these are turned on when included inside options. Possible values are: area, meanStratLine, modeStratLine, payoffLine
 
