@@ -1,7 +1,7 @@
 Let's break down a test and list the possibilities,
 
     def test_single_simulation(self):#Runs the program and outputs time plot
-        s = GameDynamicsWrapper(Costly_Signaling, WrightFisher, game_kwargs=dict(a=2)
+        s = GameDynamicsWrapper(Costly_Signaling, WrightFisher, game_kwargs=dict(a=2))
         s.simulate(num_gens=50)
 
 First choose a name for the test (test_single_simulation)
